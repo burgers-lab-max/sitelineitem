@@ -58,7 +58,7 @@ svg{display:block;max-width:100%;height:auto}
 .r-row{display:flex;justify-content:space-between;gap:10px;font-size:13.5px;padding:5px 0}
 .r-row i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:8px;vertical-align:-1px}
 .r-total{display:flex;justify-content:space-between;border-top:2px dashed #c9c1ae;margin-top:8px;padding-top:10px;font-weight:700;font-size:18px}
-.stamp{position:absolute;top:18px;right:-14px;transform:rotate(14deg);border:3px solid var(--green);color:#0e8f6a;font-weight:700;font-size:13px;letter-spacing:.14em;padding:4px 10px;border-radius:6px;background:rgba(255,250,240,.85)}
+.stamp{position:absolute;top:18px;right:-14px;transform:rotate(14deg);border:3px solid var(--coral);color:var(--coral);font-weight:700;font-size:13px;letter-spacing:.14em;padding:4px 10px;border-radius:6px;background:rgba(255,250,240,.85)}
 .float{position:absolute;left:-18px;bottom:-34px;background:var(--surface);border:1px solid var(--rule);border-radius:14px;padding:12px 14px;box-shadow:0 20px 40px rgba(0,0,0,.45);font-size:13px}
 .float b{display:block;font-size:22px;color:var(--amber)}
 </style>
@@ -70,20 +70,38 @@ svg{display:block;max-width:100%;height:auto}
       <p class="lead">Line-Item pulls everyday prices apart, from a stadium hot dog to a new house, so you can see who gets every dollar.</p>
       <div class="btns">
         <a href="https://www.youtube.com/@Line-Item" target="_blank" rel="noopener" class="btn primary"><span class="play"></span>Watch on YouTube</a>
-        <a href="#about" class="btn ghost">How we do it</a>
+        <a href="#videos" class="btn ghost">See the breakdowns</a>
       </div>
     </div>
     <div class="receipt-wrap">
       <div class="receipt mono">
-        <div class="stamp">ITEMIZED</div>
-        <div class="r-head"><b>LINE—ITEM</b><span>WHAT THINGS ACTUALLY COST</span></div>
-        <div class="r-row"><span><i style="background:#2ee27f"></i>The price you pay</span><span>$ ?</span></div>
-        <div class="r-row"><span><i style="background:#4cc3ff"></i>Who gets each dollar</span><span>$ ?</span></div>
-        <div class="r-row"><span><i style="background:#ffc23d"></i>Costs you don't see</span><span>$ ?</span></div>
-        <div class="r-row"><span><i style="background:#a98bff"></i>Where the numbers come from</span><span>cited</span></div>
-        <div class="r-total"><span>THE REAL COST</span><span>itemized</span></div>
+        <div class="stamp">SAMPLE</div>
+        <div class="r-head"><b>LINE—ITEM</b><span>STADIUM CONCESSION · SEC 114</span></div>
+        <div class="r-row"><span><i style="background:#2ee27f"></i>Venue's cut</span><span>$3.80</span></div>
+        <div class="r-row"><span><i style="background:#4cc3ff"></i>Vendor profit</span><span>$2.00</span></div>
+        <div class="r-row"><span><i style="background:#ffc23d"></i>Overhead + waste</span><span>$1.60</span></div>
+        <div class="r-row"><span><i style="background:#a98bff"></i>Stand labor</span><span>$1.10</span></div>
+        <div class="r-row"><span><i style="background:#ff6b7d"></i>Frank + bun</span><span>$0.85</span></div>
+        <div class="r-row"><span><i style="background:#9a9483"></i>Condiments</span><span>$0.15</span></div>
+        <div class="r-total"><span>HOT DOG</span><span>$9.50</span></div>
       </div>
+      <div class="float mono"><b>9¢</b>of every dollar is food</div>
     </div>
+  </div>
+</section>
+
+<style>
+.ticker{border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);background:var(--surface);overflow:hidden}
+.ticker-in{display:flex;gap:40px;white-space:nowrap;padding:14px 16px;font-size:14px;animation:slide 28s linear infinite;width:max-content}
+.ticker-in span b{color:var(--green);margin-right:6px}
+.ticker-in span.up b{color:var(--coral)}
+@keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion: reduce){.ticker-in{animation:none}}
+</style>
+<section class="ticker mono" aria-label="Sample prices">
+  <div class="ticker-in">
+    <span><b>$9.50</b>stadium hot dog</span><span class="up"><b>$2,480/mo</b>$300k house, all in</span><span><b>$0.45</b>of beans in a $6 latte</span><span class="up"><b>$11,200/yr</b>to own a car</span><span><b>$4.10</b>movie popcorn markup</span><span class="up"><b>$38</b>a month for "free" checking</span>
+    <span><b>$9.50</b>stadium hot dog</span><span class="up"><b>$2,480/mo</b>$300k house, all in</span><span><b>$0.45</b>of beans in a $6 latte</span><span class="up"><b>$11,200/yr</b>to own a car</span><span><b>$4.10</b>movie popcorn markup</span><span class="up"><b>$38</b>a month for "free" checking</span>
   </div>
 </section>
 
@@ -99,6 +117,36 @@ svg{display:block;max-width:100%;height:auto}
 .donut-card{background:var(--surface);border:1px solid var(--rule);border-radius:24px;padding:28px;position:relative}
 .note{font-size:12px;color:var(--muted);margin:16px 0 0}
 </style>
+<section class="split">
+  <div class="donut-card">
+    <svg viewBox="0 0 220 220" role="img" aria-label="Donut chart of where the $9.50 goes">
+      <g transform="rotate(-90 110 110)" fill="none" stroke-width="30">
+        <circle cx="110" cy="110" r="78" stroke="#243041"/>
+        <circle cx="110" cy="110" r="78" pathLength="100" stroke="#2ee27f" stroke-dasharray="39.5 60.5" stroke-dashoffset="0"/>
+        <circle cx="110" cy="110" r="78" pathLength="100" stroke="#4cc3ff" stroke-dasharray="20.5 79.5" stroke-dashoffset="-40"/>
+        <circle cx="110" cy="110" r="78" pathLength="100" stroke="#ffc23d" stroke-dasharray="16.5 83.5" stroke-dashoffset="-61"/>
+        <circle cx="110" cy="110" r="78" pathLength="100" stroke="#a98bff" stroke-dasharray="11.5 88.5" stroke-dashoffset="-78"/>
+        <circle cx="110" cy="110" r="78" pathLength="100" stroke="#ff6b7d" stroke-dasharray="9.5 90.5" stroke-dashoffset="-90"/>
+      </g>
+      <text x="110" y="106" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="30" font-weight="700" fill="#f4f1e8">$9.50</text>
+      <text x="110" y="130" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="11" fill="#8d97a7">ONE HOT DOG</text>
+    </svg>
+  </div>
+  <div>
+    <p class="kicker mono">SAMPLE BREAKDOWN</p>
+    <h2>The food is the smallest line on the receipt.</h2>
+    <p>The building takes the biggest bite. Here's where every dollar of a $9.50 stadium hot dog lands.</p>
+    <div class="legend">
+      <div class="lg"><i style="background:#2ee27f"></i><span>Venue's cut</span><b>40%</b></div>
+      <div class="lg"><i style="background:#4cc3ff"></i><span>Vendor profit</span><b>21%</b></div>
+      <div class="lg"><i style="background:#ffc23d"></i><span>Overhead + waste</span><b>17%</b></div>
+      <div class="lg"><i style="background:#a98bff"></i><span>Stand labor</span><b>12%</b></div>
+      <div class="lg"><i style="background:#ff6b7d"></i><span>Food + packaging</span><b>10%</b></div>
+    </div>
+    <p class="note">Sample figures for layout. Swap in sourced numbers before launch.</p>
+  </div>
+</section>
+
 <style>
 .videos{max-width:1120px;margin:0 auto;padding:24px 16px 88px}
 .vhead{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px;margin-bottom:28px}
@@ -112,18 +160,76 @@ svg{display:block;max-width:100%;height:auto}
 .vbody h3{margin:0 0 6px;font-size:18px;line-height:1.25}
 .vbody p{margin:0;font-size:14px;color:var(--muted)}
 .meta{display:flex;gap:10px;margin-top:12px;font-size:12px;color:var(--muted)}
-.vcard.soon{grid-column:1/-1;border-style:dashed}
-.vcard.soon .vbody{padding:28px}
 .tag{padding:3px 8px;border-radius:999px;background:var(--surface2);border:1px solid var(--rule)}
 </style>
 <section class="videos" id="videos">
   <div class="vhead">
     <div><p class="kicker mono">LATEST</p><h2>Fresh breakdowns</h2></div>
+    <span class="note mono" style="margin:0">Titles and figures are samples</span>
   </div>
   <div class="grid">
 <!-- VIDEOS:START -->
-    <a class="vcard soon" href="https://www.youtube.com/@Line-Item" target="_blank" rel="noopener">
-      <div class="vbody"><h3>First videos coming soon</h3><p>New breakdowns will show up here as soon as they're posted on YouTube. Subscribe to catch the first one.</p><div class="meta mono"><span>youtube.com/@Line-Item</span></div></div>
+    <a class="vcard" href="#subscribe">
+      <svg viewBox="0 0 320 180" role="img" aria-label="House video thumbnail">
+        <defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff9a3d"/><stop offset="1" stop-color="#ff4f6d"/></linearGradient></defs>
+        <rect width="320" height="180" fill="url(#g1)"/>
+        <circle cx="250" cy="40" r="70" fill="#fff" opacity=".12"/>
+        <path d="M30 108 L95 52 L160 108 V160 H30 Z" fill="#fffaf0"/>
+        <path d="M22 112 L95 46 L168 112" fill="none" stroke="#1a1a1a" stroke-width="8" stroke-linejoin="round"/>
+        <rect x="82" y="118" width="26" height="42" rx="3" fill="#1a1a1a"/>
+        <rect x="44" y="116" width="24" height="20" fill="#4cc3ff"/><rect x="122" y="116" width="24" height="20" fill="#4cc3ff"/>
+        <text x="300" y="98" text-anchor="end" font-family="Space Grotesk,Arial Black,sans-serif" font-size="40" font-weight="700" fill="#fff" stroke="#1a1a1a" stroke-width="6" paint-order="stroke">$2,480</text>
+        <text x="300" y="124" text-anchor="end" font-family="JetBrains Mono,monospace" font-size="13" font-weight="700" fill="#1a1a1a">A MONTH?!</text>
+        <rect x="262" y="148" width="48" height="22" rx="4" fill="#000" opacity=".75"/><text x="286" y="163" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="12" fill="#fff">14:20</text>
+      </svg>
+      <div class="vbody"><h3>What a $300k house really costs</h3><p>The quoted mortgage leaves out taxes, insurance and PMI.</p><div class="meta mono"><span class="tag">Housing</span><span>14 min</span></div></div>
+    </a>
+    <a class="vcard" href="#subscribe">
+      <svg viewBox="0 0 320 180" role="img" aria-label="Latte video thumbnail">
+        <defs><linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2ee27f"/><stop offset="1" stop-color="#0e8f6a"/></linearGradient></defs>
+        <rect width="320" height="180" fill="url(#g2)"/>
+        <circle cx="70" cy="160" r="90" fill="#fff" opacity=".1"/>
+        <path d="M40 58 H126 L116 158 H50 Z" fill="#fffaf0"/>
+        <rect x="34" y="46" width="98" height="16" rx="5" fill="#1a1a1a"/>
+        <rect x="46" y="92" width="74" height="30" fill="#7a4b2a"/>
+        <path d="M70 34 q8 -12 0 -22 M92 34 q8 -12 0 -22" stroke="#fffaf0" stroke-width="4" fill="none" stroke-linecap="round"/>
+        <text x="300" y="98" text-anchor="end" font-family="Space Grotesk,Arial Black,sans-serif" font-size="44" font-weight="700" fill="#fff" stroke="#1a1a1a" stroke-width="6" paint-order="stroke">$0.45</text>
+        <text x="300" y="124" text-anchor="end" font-family="JetBrains Mono,monospace" font-size="13" font-weight="700" fill="#1a1a1a">IS THE COFFEE</text>
+        <rect x="262" y="148" width="48" height="22" rx="4" fill="#000" opacity=".75"/><text x="286" y="163" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="12" fill="#fff">11:05</text>
+      </svg>
+      <div class="vbody"><h3>Where your $6 latte goes</h3><p>Rent and labor outweigh the beans by a mile.</p><div class="meta mono"><span class="tag">Food &amp; drink</span><span>11 min</span></div></div>
+    </a>
+    <a class="vcard" href="#subscribe">
+      <svg viewBox="0 0 320 180" role="img" aria-label="Car video thumbnail">
+        <defs><linearGradient id="g3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4cc3ff"/><stop offset="1" stop-color="#5a5cff"/></linearGradient></defs>
+        <rect width="320" height="180" fill="url(#g3)"/>
+        <rect x="0" y="140" width="320" height="40" fill="#000" opacity=".15"/>
+        <path d="M20 128 L42 94 Q52 80 74 80 H124 Q144 80 156 96 L172 116 H184 V140 H20 Z" fill="#ffc23d" stroke="#1a1a1a" stroke-width="4" stroke-linejoin="round"/>
+        <path d="M60 92 H96 V112 H48 Z M104 92 H128 L144 112 H104 Z" fill="#cfefff" stroke="#1a1a1a" stroke-width="3"/>
+        <circle cx="58" cy="142" r="16" fill="#1a1a1a"/><circle cx="58" cy="142" r="6" fill="#aaa"/>
+        <circle cx="146" cy="142" r="16" fill="#1a1a1a"/><circle cx="146" cy="142" r="6" fill="#aaa"/>
+        <text x="306" y="92" text-anchor="end" font-family="Space Grotesk,Arial Black,sans-serif" font-size="36" font-weight="700" fill="#fff" stroke="#1a1a1a" stroke-width="6" paint-order="stroke">$11,200</text>
+        <text x="306" y="118" text-anchor="end" font-family="JetBrains Mono,monospace" font-size="13" font-weight="700" fill="#1a1a1a">EVERY YEAR</text>
+        <rect x="262" y="148" width="48" height="22" rx="4" fill="#000" opacity=".75"/><text x="286" y="163" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="12" fill="#fff">12:40</text>
+      </svg>
+      <div class="vbody"><h3>The true cost of running a car</h3><p>Fuel is the small line. Depreciation is the big one.</p><div class="meta mono"><span class="tag">Cars</span><span>12 min</span></div></div>
+    </a>
+    <a class="vcard" href="#subscribe">
+      <svg viewBox="0 0 320 180" role="img" aria-label="Stadium video thumbnail">
+        <defs><linearGradient id="g4" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a98bff"/><stop offset="1" stop-color="#3a1f8f"/></linearGradient></defs>
+        <rect width="320" height="180" fill="url(#g4)"/>
+        <path d="M0 0 L60 0 L110 120 Z M320 0 L260 0 L210 120 Z" fill="#fff" opacity=".1"/>
+        <ellipse cx="96" cy="128" rx="78" ry="34" fill="#1a1a1a"/>
+        <ellipse cx="96" cy="122" rx="68" ry="26" fill="#2ee27f"/>
+        <ellipse cx="96" cy="122" rx="20" ry="8" fill="none" stroke="#fff" stroke-width="2"/>
+        <path d="M96 96 V148" stroke="#fff" stroke-width="2"/>
+        <rect x="28" y="40" width="5" height="60" fill="#1a1a1a"/><circle cx="30" cy="38" r="8" fill="#fffaf0"/>
+        <rect x="160" y="40" width="5" height="60" fill="#1a1a1a"/><circle cx="162" cy="38" r="8" fill="#fffaf0"/>
+        <text x="306" y="98" text-anchor="end" font-family="Space Grotesk,Arial Black,sans-serif" font-size="50" font-weight="700" fill="#fff" stroke="#1a1a1a" stroke-width="6" paint-order="stroke">40%</text>
+        <text x="306" y="124" text-anchor="end" font-family="JetBrains Mono,monospace" font-size="13" font-weight="700" fill="#fff">TO THE VENUE</text>
+        <rect x="262" y="148" width="48" height="22" rx="4" fill="#000" opacity=".75"/><text x="286" y="163" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="12" fill="#fff">9:55</text>
+      </svg>
+      <div class="vbody"><h3>Why stadium food costs so much</h3><p>A $9.50 hot dog, split into every line.</p><div class="meta mono"><span class="tag">Sports</span><span>10 min</span></div></div>
     </a>
 <!-- VIDEOS:END -->
   </div>
@@ -173,7 +279,7 @@ footer{max-width:1120px;margin:0 auto;padding:28px 16px 44px;border-top:1px soli
 <section class="sub" id="subscribe">
   <div class="subbox">
     <h2>Get the next receipt.</h2>
-    <p>Long-form breakdowns of what things really cost.</p>
+    <p>A new long-form breakdown every week.</p>
     <a class="subbtn" href="https://www.youtube.com/@Line-Item?sub_confirmation=1" target="_blank" rel="noopener"><span class="play"></span>Subscribe on YouTube</a>
     <p class="mono" style="margin:18px 0 0;font-size:12px;opacity:.7">youtube.com/@Line-Item</p>
   </div>
@@ -181,6 +287,7 @@ footer{max-width:1120px;margin:0 auto;padding:28px 16px 44px;border-top:1px soli
 <footer>
   <span class="mono">LINE—ITEM · lineitem.tv</span>
   <span><a href="https://www.youtube.com/@Line-Item" target="_blank" rel="noopener">YouTube @Line-Item</a></span>
+  <span>Contact: [email]</span>
 </footer>
 </body>
 </html>
