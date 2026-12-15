@@ -13,6 +13,6 @@ The Line-Item homepage, hosted on GitHub Pages.
 3. Back in Settings > Pages, tick "Enforce HTTPS" once it's offered (DNS can take up to a day).
 4. Actions tab > Update videos > Run workflow, to pull in real videos once the channel has some.
 
-Optional: if the channel lookup ever fails, add a repository variable `YT_CHANNEL_ID` (starts with UC) under Settings > Secrets and variables > Actions > Variables.
+The channel ID (UCoQXeFPtDepDzguBtvd8s3Q, for @Line-Item) is built into the workflow, so no repository variable is needed.
 
 The sample prices, stats and ticker are placeholders and need sourced figures before the site is shared.

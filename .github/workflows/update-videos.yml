@@ -18,7 +18,7 @@ jobs:
           python-version: "3.12"
       - name: Rebuild video cards from the YouTube feed
         env:
-          YT_CHANNEL_ID: ${{ vars.YT_CHANNEL_ID }}
+          YT_CHANNEL_ID: ${{ vars.YT_CHANNEL_ID || 'UCoQXeFPtDepDzguBtvd8s3Q' }}
           YT_HANDLE: "@Line-Item"
         run: python update_videos.py
       - name: Commit if anything changed
