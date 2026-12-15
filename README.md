@@ -15,4 +15,4 @@ The Line-Item homepage, hosted on GitHub Pages.
 
 Optional: if the channel lookup ever fails, add a repository variable `YT_CHANNEL_ID` (starts with UC) under Settings > Secrets and variables > Actions > Variables.
 
-The sample prices, stats and ticker are placeholders and need sourced figures before the site is shared.
+Rule: no figures go on this page unless they come from a verified source. Until videos are posted, the videos section shows a "coming soon" note.
