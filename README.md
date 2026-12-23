@@ -15,4 +15,4 @@ The Line-Item homepage, hosted on GitHub Pages.
 
 The channel ID (UCoQXeFPtDepDzguBtvd8s3Q, for @Line-Item) is built into the workflow, so no repository variable is needed.
 
-The sample prices, stats and ticker are placeholders and need sourced figures before the site is shared.
+Every figure on the page must come from a primary source, with a source line next to it. The video cards between the markers are coming-soon cards until the channel's first video is in the feed.
